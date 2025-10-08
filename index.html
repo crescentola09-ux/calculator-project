@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="inde.css">
+</head>
+<body>
+    <section class="container">
+          <form action="#" name="calcy">
+            <input type="text" id="src" placeholder="0" name="screen" class="input">
+            <div class="btns">
+                <input type="button" value="C" class="clearbutton"  onclick="calcy.screen.value=''">
+                <input type="button" value="CE" class="clearbutton" onclick="calcy.screen.value= calcy.screen.value.slice(0, -1)">
+                <input type="button" value="x!" class="opebutton" onclick="factorial()">
+                <input type="button" value="&plusmn;" class="opebutton" onclick="negate()">
+
+                <input type="button" value="x&#xb2" class="opebutton" onclick="square()">
+                <input type="button" value="MOD" class="opebutton">
+                <input type="button" value="Abs" class="opebutton" onclick="calcy.screen.value = Math.abs(calcy.screen.value)">
+                <input type="button" value="%" class="opebutton" onclick="calcy.screen.value+='%'">
+
+                <input type="button" value="7" class="button" onclick="calcy.screen.value+= '7'">
+                <input type="button" value="8" class="button" onclick="calcy.screen.value+= '8'">
+                <input type="button" value="9" class="button" onclick="calcy.screen.value+= '9'">
+                <input type="button" value="&divide;" class="opebutton" onclick="calcy.screen.value+='/'">
+
+                <input type="button" value="4" class="button" onclick="calcy.screen.value+= '4'">
+                <input type="button" value="5" class="button" onclick="calcy.screen.value+= '5'">
+                <input type="button" value="6" class="button" onclick="calcy.screen.value+= '6'">
+                <input type="button" value="&times;" class="opebutton" onclick="calcy.screen.value+='*'">
+
+                <input type="button" value="1" class="button" onclick="calcy.screen.value+= '1'">
+                <input type="button" value="2" class="button" onclick="calcy.screen.value+= '2'">
+                <input type="button" value="3" class="button" onclick="calcy.screen.value+= '3'">
+                <input type="button" value="&ndash;" class="opebutton"onclick="calcy.screen.value+='-'">
+
+                <input type="button" value="." class="button" onclick="calcy.screen.value+= '.'">
+                <input type="button" value="0" class="button" onclick="calcy.screen.value+= '0'">
+                <input type="button" value="00" class="button" onclick="calcy.screen.value+= '00'">
+                <input type="button" value="+" class="opebutton" onclick="calcy.screen.value+= '+'">
+
+                <input type="button" value="(" class="button" onclick="calcy.screen.value+='('">
+                <input type="button" value=")" class="button" onclick="calcy.screen.value+=')'">
+                <input type="button" value="&radic;" class="opebutton" onclick="calcy.screen.value = Math.sqrt(calcy.screen.value)">
+                <input type="button" value="=" class="" id="equalbutton" onclick="equal()">
+            </div>
+          </form>
+    </section>
+
+    <script src="index.js"></script>
+</body>
+</html>
